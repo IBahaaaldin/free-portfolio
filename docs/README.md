@@ -16,7 +16,7 @@
 
 ## 📌 About This Project
 
-This is a clean, responsive portfolio website built from scratch using **HTML**, **CSS**, and **JavaScript**. Designed to be professional, fast, mobile-friendly, and **ATS-aware**, this portfolio showcases key projects, skills, and contact links for recruiters, hiring managers, and collaborators.
+This is a clean, responsive portfolio website built from scratch using **HTML**, **CSS**, and **JavaScript**. Designed to be professional, fast, mobile-friendly, and **ATS-aware**, it is a template: the name, text, projects and photos on the page are samples for you to replace.
 
 > Created by IBahaaaldin, a second-year Computer Science – AI student at the British University in Dubai.
 
@@ -25,8 +25,8 @@ This is a clean, responsive portfolio website built from scratch using **HTML**,
 ## ✨ Features
 
 - Responsive layout (desktop, tablet, mobile)
-- GitHub Projects integration 
-- Contact form
+- Project cards, skills and about sections
+- Contact form layout (it needs a form service or backend before it can send messages)
 - Accessible, SEO-friendly structure
 
 ---
@@ -34,7 +34,7 @@ This is a clean, responsive portfolio website built from scratch using **HTML**,
 ## 🛠️ Tech Stack
 
 - HTML5
-- CSS3 (custom + variables)
+- Tailwind CSS (from its CDN) and custom CSS
 - JavaScript (vanilla)
 
 ---
@@ -47,13 +47,11 @@ This is a clean, responsive portfolio website built from scratch using **HTML**,
 
 ## 📁 Project Structure
 
-```
-Portfolio/
-├── docs/
-│   └── assets/
-│       ├── Portfolio_banner.jpg
-│       └── Website_preview.jpg
-│
+```text
+docs/
+├── assets/
+│   ├── Portfolio_banner.jpg
+│   └── Website_preview.jpg
 ├── index.html
 ├── LICENSE
 └── README.md
@@ -61,16 +59,17 @@ Portfolio/
 
 ---
 
-## 🛠 Projects Highlighted
+## 🚀 Use It Yourself
 
-- ✅ [To-Do App (Java)](https://github.com/IBahaaaldin/To-Do-App-java)
-- ✅ [To-Do App (Python)](https://github.com/IBahaaaldin/To-Do-App-python)
-- ✅ [GPA Calculator (Python)](https://github.com/IBahaaaldin/GPA-Calculator-python)
+```bash
+git clone https://github.com/IBahaaaldin/Free_Portfolio.git
+cd Free_Portfolio
+open docs/index.html   # macOS. On Windows use: start docs/index.html
+```
 
-Each includes:
-- Project summary
-- Screenshot preview
-- GitHub repository links
+1. Open `docs/index.html` in an editor and replace every `YourName` with your name.
+2. Swap the sample text, projects and pictures for your own.
+3. To publish it with GitHub Pages, go to **Settings → Pages** and choose your main branch and the `/docs` folder.
 
 ---
 
