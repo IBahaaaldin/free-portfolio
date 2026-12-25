@@ -62,8 +62,8 @@ docs/
 ## 🚀 Use It Yourself
 
 ```bash
-git clone https://github.com/IBahaaaldin/free-portfolio.git
-cd free-portfolio
+git clone https://github.com/IBahaaaldin/Free_Portfolio.git
+cd Free_Portfolio
 open docs/index.html   # macOS. On Windows use: start docs/index.html
 ```
 
